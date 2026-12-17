@@ -32,18 +32,17 @@
       { t: 'Qurʾān', h: 'institutes-quran.html', d: 'Four institutes + private teachers' }
     ] },
     { t: 'Tools', h: 'tools.html', k: 'tools' },
-    { t: 'FAQ', h: 'faq.html', k: 'faq' },
-    { t: 'Community', h: 'community.html', k: 'community' }
+    { t: 'FAQ', h: 'faq.html', k: 'faq' }
   ];
-  var CTA = { t: 'Services', h: 'services.html' };
+  var CTA = { t: 'Community', h: 'community.html' };
 
   var FOOT = [
     { t: 'Guide', l: [['Visa & Arrival', 'visa.html'], ['Housing', 'housing.html'], ['Daily Life', 'life.html'], ['Safety', 'safety.html']] },
     { t: 'Institutes', l: [['Overview', 'institutes.html'], ['Arabic institutes', 'institutes-arabic.html'], ['Qurʾān institutes', 'institutes-quran.html']] },
     { t: 'Tools & help', l: [['Budget & checklist', 'tools.html'], ['FAQ', 'faq.html'], ['Community groups', 'community.html']] },
-    { t: 'Services', l: [['Our services', 'services.html'], ['Book a call', 'services.html?service=essential#enquire'], ['About', 'about.html']] }
+    { t: 'About', l: [['About this guide', 'about.html'], ['Privacy', 'privacy.html']] }
   ];
-  var LEGAL = [['Terms', 'terms.html'], ['Privacy', 'privacy.html']];
+  var LEGAL = [['Privacy', 'privacy.html']];
 
   var LANGS = [
     ['en', '🇬🇧', 'English', 'English'], ['fr', '🇫🇷', 'French', 'Français'], ['ru', '🇷🇺', 'Russian', 'Русский'],
@@ -87,7 +86,7 @@
         out += '<a href="' + (it.h === 'index.html' ? '/' : it.h) + '"' + (isHere(it.h) ? ' class="active"' : '') + '>' + it.t + '</a>';
       }
     });
-    return out + '<a class="sn-cta' + (isHere(CTA.h) ? ' active' : '') + '" href="' + CTA.h + '">Our services →</a>';
+    return out + '<a class="sn-cta' + (isHere(CTA.h) ? ' active' : '') + '" href="' + CTA.h + '">Join the community →</a>';
   }
   function langHtml() {
     var btns = LANGS.map(function (l) {

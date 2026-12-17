@@ -13,10 +13,10 @@
   *{transition:none!important;animation:none!important}
 }
 :root{
-  --mu:#3A2036; --mu-deep:#1E0D1A; --mu-mid:#4D2645; --mu-raise:#5A3055; --mu-lift:rgba(90,48,85,.4);
-  --mint:#DCE8DB; --mint-dim:rgba(220,232,219,.1); --mint-border:rgba(220,232,219,.18);
-  --gold:#C9A84C; --gold-dim:rgba(201,168,76,.15);
-  --ink:#F2EDE9; --ink-soft:#C0A8B5; --ink-muted:#7A6070;
+  --mu:#1B4448; --mu-deep:#0F2B2F; --mu-mid:#23575B; --mu-raise:#2A5E62; --mu-lift:rgba(44,96,101,.4);
+  --mint:#EADFC4; --mint-dim:rgba(232,223,196,.1); --mint-border:rgba(232,223,196,.18);
+  --gold:#E0BF7A; --gold-dim:rgba(200,164,90,.15);
+  --ink:#F3EDDF; --ink-soft:#B8C5C1; --ink-muted:#B8C5C1;
   --r:8px;
 }
 html{scroll-behavior:smooth;background:var(--mu-deep)}
@@ -41,7 +41,7 @@ a{color:inherit;text-decoration:none}
 @media(prefers-reduced-motion:reduce){
   .hero-geo-spin{animation:none}
 }
-.hero-vignette{position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 80% 50%,transparent 30%,rgba(30,13,26,.7) 100%)}
+.hero-vignette{position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 80% 50%,transparent 30%,rgba(15,43,47,.7) 100%)}
 .hero-vignette-b{position:absolute;bottom:0;left:0;right:0;height:200px;background:linear-gradient(to top,var(--mu-deep),transparent)}
 .hero-inner{position:relative;z-index:2;max-width:1400px;margin:0 auto;padding:72px 32px 120px;width:100%;display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center}
 .hero-left{}
@@ -62,7 +62,7 @@ a{color:inherit;text-decoration:none}
 .btn-outline{border:1.5px solid var(--mint-border);color:var(--ink-soft);font-size:.78rem;font-weight:600;letter-spacing:.04em;padding:12px 26px;border-radius:var(--r);display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,color .15s;cursor:pointer}
 .btn-outline:hover{border-color:var(--mint);color:var(--mint)}
 .hero-right{}
-.hero-card{background:rgba(90,48,85,.25);border:1px solid var(--mint-border);border-radius:12px;padding:28px;backdrop-filter:blur(8px)}
+.hero-card{background:rgba(44,96,101,.25);border:1px solid var(--mint-border);border-radius:12px;padding:28px;backdrop-filter:blur(8px)}
 .hero-card-title{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
 .hc-stat{display:flex;align-items:baseline;gap:8px;padding:12px 0;border-bottom:1px solid var(--mint-dim)}
 .hc-stat:last-child{border-bottom:none}
@@ -74,6 +74,10 @@ a{color:inherit;text-decoration:none}
 .hero-scroll svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5;animation:bob 2.5s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
 /* ── PATHS ── */
+/* Light sections: the same components, re-pointed at the ivory palette */
+.lt{--mu-raise:#F0E9D8;--mu-lift:rgba(27,68,72,.06);--mu:#F0E9D8;--mu-deep:#F8F3E8;--mu-mid:#FFFDF8;--mint:#1B4448;--mint-dim:rgba(27,68,72,.07);--mint-border:#DCCFB2;--gold:#7A5C1C;--gold-dim:rgba(122,92,28,.12);--ink:#1C2A2D;--ink-soft:#44575A;--ink-muted:#5D6A69}
+.lt .btn-mint{color:#FFFDF8}
+.lt h1,.lt h2,.lt h3{color:var(--ink)}
 .paths-section{background:var(--mu-deep);padding:100px 0}
 .wrap{max-width:1280px;margin:0 auto;padding:0 32px}
 .section-header{margin-bottom:52px}
@@ -133,7 +137,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 .bt-title{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-weight:700;color:var(--ink)}
 .bt-hint{font-size:.8rem;color:var(--ink-muted);line-height:1.5}
 /* ── RESULT MODAL ── */
-.path-modal-overlay{display:none;position:fixed;inset:0;z-index:1000;background:rgba(20,9,17,.82);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:24px}
+.path-modal-overlay{display:none;position:fixed;inset:0;z-index:1000;background:rgba(9,30,33,.82);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:24px}
 .path-modal-overlay.open{display:flex;animation:fadeIn .2s ease}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .path-modal{background:var(--mu-mid);border:1px solid var(--mint-border);border-radius:16px;max-width:720px;width:100%;max-height:88vh;overflow-y:auto;position:relative;animation:modalIn .3s cubic-bezier(.2,.9,.3,1.1)}
@@ -198,14 +202,14 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 .ic-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .ic-name{font-family:"Cormorant Garamond",serif;font-size:1.1rem;font-weight:600;color:var(--ink);line-height:1.2}
 .ic-ar{font-family:"Amiri",serif;font-size:.88rem;color:var(--gold);display:block;margin-top:2px;direction:rtl}
-.ic-badge{font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;background:var(--gold-dim);color:var(--gold);border:1px solid rgba(201,168,76,.3)}
+.ic-badge{font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;background:var(--gold-dim);color:var(--gold);border:1px solid rgba(200,164,90,.3)}
 .ic-meta{display:flex;gap:10px;flex-wrap:wrap}
 .ic-meta span{font-size:.75rem;color:var(--ink-muted)}
 .ic-meta strong{color:var(--mint)}
 .ic-desc{font-size:.83rem;color:var(--ink-soft);line-height:1.6;flex:1}
 .ic-link{font-size:.72rem;font-weight:700;color:var(--mint);letter-spacing:.04em;display:inline-flex;align-items:center;gap:4px;margin-top:auto}
 .ic-link svg{width:10px;height:10px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round}
-.ic-sisters{border-color:rgba(220,232,219,.35);background:rgba(90,48,85,.45)}
+.ic-sisters{border-color:var(--mint-border);background:var(--mint-dim)}
 .inst-scroll-hint{font-size:.72rem;color:var(--ink-muted);text-align:center;margin-top:14px;letter-spacing:.06em;opacity:.7}
 /* ── TESTIMONIAL ── */
 .quote-section{padding:100px 0;background:var(--mu);text-align:center;position:relative;overflow:hidden}
@@ -244,7 +248,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 .comm-link{display:flex;align-items:center;gap:10px;background:var(--mu-mid);border:1px solid var(--mint-border);border-radius:8px;padding:11px 14px;font-size:.82rem;color:var(--ink-soft);transition:border-color .15s,background .15s,color .15s}
 .comm-link:hover{border-color:var(--mint);background:var(--mu-raise);color:var(--ink)}
 .comm-plat{font-size:.6rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 7px;border-radius:4px;flex-shrink:0}
-.comm-plat.wa{background:rgba(220,232,219,.15);color:var(--mint)}
+.comm-plat.wa{background:rgba(232,223,196,.15);color:var(--mint)}
 .comm-plat.tg{background:var(--gold-dim);color:var(--gold)}
 .comm-footnote{font-size:.76rem;color:var(--ink-muted);text-align:center;margin-top:36px;line-height:1.6;max-width:560px;margin-left:auto;margin-right:auto}
 @media(max-width:1023px){
@@ -309,7 +313,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
 .svc-card{display:flex;flex-direction:column;gap:8px;padding:28px 26px;background:var(--mu-mid);border:1px solid var(--mint-border);border-radius:16px;transition:border-color .2s,transform .2s}
 .svc-card:hover{border-color:var(--mint);transform:translateY(-3px)}
-.svc-card.hl{background:linear-gradient(160deg,var(--mu-raise),var(--mu-mid));border-color:rgba(220,232,219,.4)}
+.svc-card.hl{background:linear-gradient(160deg,var(--mu-raise),var(--mu-mid));border-color:rgba(232,223,196,.4)}
 .svc-k{font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .svc-card h3{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:700;color:var(--ink);line-height:1.15}
 .svc-price{font-family:"Cormorant Garamond",serif;font-size:2.3rem;font-weight:700;color:var(--mint);line-height:1}
@@ -323,7 +327,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </style>
 <link rel="stylesheet" href="shell.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#1E0D1A">
+<meta name="theme-color" content="#0F2B2F">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Al-Maslak al-Muyassar">
 <meta property="og:title" content="Al-Maslak al-Muyassar — Studying in Egypt">
@@ -346,7 +350,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
     <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
       <defs>
         <pattern id="geo" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
-          <g fill="none" stroke="#DCE8DB" stroke-width="0.7">
+          <g fill="none" stroke="#EADFC4" stroke-width="0.7">
             <!-- 8-pointed star tile -->
             <polygon points="40,4 47,20 64,20 51,31 56,48 40,38 24,48 29,31 16,20 33,20"/>
             <polygon points="40,20 46,30 56,30 48,37 51,48 40,42 29,48 32,37 24,30 34,30"/>
@@ -390,8 +394,8 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <div class="hero-card">
         <div class="hero-card-title">At a glance</div>
         <div class="hc-stat"><span class="hc-val">12</span><span class="hc-lbl">Arabic &amp; Qurʾān institutes reviewed with real pricing &amp; schedules</span></div>
-        <div class="hc-stat"><span class="hc-val">$50</span><span class="hc-lbl">Cheapest institute per level — Dār Ḥafṣah (sisters)</span></div>
-        <div class="hc-stat"><span class="hc-val">£70</span><span class="hc-lbl">Shared accommodation from — Nasr City</span></div>
+        <div class="hc-stat"><span class="hc-val">Fees</span><span class="hc-lbl">Confirm current fees directly with each centre, including Dār Ḥafṣah (sisters)</span></div>
+        <div class="hc-stat"><span class="hc-val">£70</span><span class="hc-lbl">Shared room, student-reported (historical) — Nasr City</span></div>
         <div class="hc-stat"><span class="hc-val">9</span><span class="hc-lbl">Languages supported via built-in translate</span></div>
       </div>
     </div>
@@ -502,7 +506,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </div>
 
 <!-- EXPLORE THE GUIDE -->
-<div class="explore-section" id="explore">
+<div class="lt explore-section" id="explore">
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">The Guide</span>
@@ -510,11 +514,11 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <p class="section-lead">Start with the visa and work your way through — or jump straight to what you need.</p>
     </div>
     <div class="ex-grid reveal">
-      <a class="ex-card" href="visa.html"><span class="ex-k">Step 1</span><h3>Visa &amp; Arrival</h3><p>The airport visa, renewals at Abasia, documents and the cash to carry.</p><span class="ex-go">Read →</span></a>
+      <a class="ex-card" href="visa.html"><span class="ex-k">Step 1</span><h3>Visa &amp; Arrival</h3><p>How the entry visa and renewal usually work, what students are asked for, and who to check with.</p><span class="ex-go">Read →</span></a>
       <a class="ex-card" href="housing.html"><span class="ex-k">Step 2</span><h3>Housing</h3><p>Where students live, what a flat costs, and how to find one safely.</p><span class="ex-go">Read →</span></a>
       <a class="ex-card" href="institutes.html"><span class="ex-k">Step 3</span><h3>Institutes</h3><p>Choose between Arabic, Qurʾān and the Islamic sciences, with quick picks.</p><span class="ex-go">Read →</span></a>
       <a class="ex-card" href="life.html"><span class="ex-k">Step 4</span><h3>Daily Life</h3><p>SIM cards, money, transport, food and everyday life in Cairo.</p><span class="ex-go">Read →</span></a>
-      <a class="ex-card" href="safety.html"><span class="ex-k">Essential</span><h3>Safety</h3><p>Documents to carry, how police checks work and where to be careful.</p><span class="ex-go">Read →</span></a>
+      <a class="ex-card" href="safety.html"><span class="ex-k">Essential</span><h3>Safety</h3><p>Keeping your documents in order, emergency contacts and staying prepared.</p><span class="ex-go">Read →</span></a>
       <a class="ex-card" href="tools.html"><span class="ex-k">Tools</span><h3>Budget &amp; Checklist</h3><p>A realistic monthly budget and a printable pre-departure checklist.</p><span class="ex-go">Use the tools →</span></a>
       <a class="ex-card" href="institutes-arabic.html"><span class="ex-k">Compare</span><h3>Arabic Institutes</h3><p>Eight marākiz with real prices, schedules and student reviews.</p><span class="ex-go">Compare →</span></a>
       <a class="ex-card" href="institutes-quran.html"><span class="ex-k">Compare</span><h3>Qurʾān Institutes</h3><p>Four places to memorise and study — and how to find a private teacher.</p><span class="ex-go">Compare →</span></a>
@@ -553,9 +557,9 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
         <div class="why-text">
           <div class="why-icon-row"><div class="why-icon-box"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="why-icon-label">Affordability</span></div>
           <h3 class="why-heading">Exceptional value against UK tuition costs</h3>
-          <p class="why-body">Institute fees from $50–200 per level. Shared accommodation from £70/month. Total living costs for a solo student from £400–600/month. For comparison, UK university tuition alone runs about £9,250 a year — a full year of study, housing and living costs in Cairo can come in below that figure.</p>
+          <p class="why-body">Student-reported figures (historical, not confirmed): institute fees around $50–200 per level, shared accommodation from about £70/month, and living costs of about £400–600/month for a solo student. Prices change, so check before you plan. For comparison, UK university tuition alone runs about £9,250 a year — a full year of study, housing and living costs in Cairo can come in below that figure.</p>
         </div>
-        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">£70</span><span class="why-big-lbl">Shared accommodation from, per month</span></div></div>
+        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">£70</span><span class="why-big-lbl">Shared room per month — student-reported, historical</span></div></div>
         <span class="why-num">03</span>
       </div>
       <div class="why-item reveal">
@@ -572,7 +576,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </div>
 
 <!-- INSTITUTES (horizontal scroll) -->
-<div class="inst-section">
+<div class="lt inst-section">
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">Institutes</span>
@@ -585,37 +589,37 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <div class="inst-card" onclick="location.href='institutes-arabic.html#ibaanah'">
         <div class="ic-top"><div><div class="ic-name">Al-Ibānah<span class="ic-ar notranslate" translate="no" lang="ar">مركز الإبانة</span></div></div><span class="ic-badge">Grammar</span></div>
         <div class="ic-meta"><span><strong>$200</strong>/level</span><span>21 levels</span><span>90 hrs/level</span></div>
-        <p class="ic-desc">The most rigorous grammar institute in Nasr City. Deep Naḥw, Ṣarf, and Balāgha. Requires more time and effort from the student — some prior experience is recommended.</p>
+        <p class="ic-desc">Known among students for a strong grammar focus: Naḥw, Ṣarf and Balāgha. Requires more time and effort from the student — some prior experience is recommended.</p>
         <span class="ic-link">Full details + photos <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#fajr'">
         <div class="ic-top"><div><div class="ic-name">Fajr Centre<span class="ic-ar notranslate" translate="no" lang="ar">فجر للغة العربية</span></div></div><span class="ic-badge">Speaking</span></div>
-        <div class="ic-meta"><span><strong style="color:var(--mint)">$91</strong><span style="color:var(--ink-muted);text-decoration:line-through;font-size:.68rem">$140</span></span><span>19 levels</span><span>2.5 hrs/day</span></div>
-        <p class="ic-desc">One of Cairo's oldest institutes. Currently 35% discounted. Excellent for beginners. Ministry of Social Solidarity registered.</p>
+        <div class="ic-meta"><span>Confirm fees with the centre</span><span>19 levels</span><span>2.5 hrs/day</span></div>
+        <p class="ic-desc">One of Cairo's oldest institutes. Fees and any discounts change — confirm with the centre. Often chosen by beginners.</p>
         <span class="ic-link">Full details + schedule <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#raseel'">
         <div class="ic-top"><div><div class="ic-name">Raseel<span class="ic-ar notranslate" translate="no" lang="ar">مركز راسيل</span></div></div><span class="ic-badge">Grammar + Speaking</span></div>
-        <div class="ic-meta"><span><strong>~2,500 EGP</strong>/level</span><span>16 levels</span><span>20% off</span></div>
+        <div class="ic-meta"><span><strong>~2,500 EGP</strong>/level</span><span>16 levels</span><span>Discounts vary</span></div>
         <p class="ic-desc">Teachers with 10+ years at Ibānah or Furqān. Small classes, projector lessons, daily homework corrected next day.</p>
         <span class="ic-link">Full details + app <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#furqan'">
         <div class="ic-top"><div><div class="ic-name">Markaz Furqān<span class="ic-ar notranslate" translate="no" lang="ar">مركز الفرقان</span></div></div><span class="ic-badge">Highly Rated</span></div>
         <div class="ic-meta"><span><strong>3,000 EGP</strong>/level</span><span>~5 weeks</span><span>~90 pg books</span></div>
-        <p class="ic-desc">Rated best for advanced students. Everyday vocab first, religious vocab later. No overload. Rest between levels.</p>
+        <p class="ic-desc">Often recommended by students for advanced study. Everyday vocab first, religious vocab later. No overload. Rest between levels.</p>
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#lisan'">
         <div class="ic-top"><div><div class="ic-name">Lisān al-ʿArab<span class="ic-ar notranslate" translate="no" lang="ar">لسان العرب</span></div></div><span class="ic-badge">Immersive</span></div>
-        <div class="ic-meta"><span><strong>4,500 EGP</strong>/level</span><span>15 levels</span><span>Ministry cert</span></div>
+        <div class="ic-meta"><span><strong>4,500 EGP</strong>/level</span><span>15 levels</span><span>Arabic-only classes</span></div>
         <p class="ic-desc">Arabic-only immersive environment from day one. Written + oral exam each level. Sessions currently in the 150s — 25+ years of operation.</p>
         <span class="ic-link">Full details + sessions <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#fusha'">
         <div class="ic-top"><div><div class="ic-name">Al-Fusha<span class="ic-ar notranslate" translate="no" lang="ar">مركز الفصحى</span></div></div><span class="ic-badge">Budget</span></div>
         <div class="ic-meta"><span><strong>2,500 EGP</strong>/level</span><span>15 levels</span><span>4 weeks</span></div>
-        <p class="ic-desc">One of the most affordable options. International student body — Arabic, English, French, Russian speakers. Gradual Fuṣḥā immersion.</p>
+        <p class="ic-desc">International student body — Arabic, English, French, Russian speakers. Gradual Fuṣḥā immersion.</p>
         <span class="ic-link">Full details + sessions <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#diya'">
@@ -625,9 +629,9 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card ic-sisters" onclick="location.href='institutes-arabic.html#darhafsah'">
-        <div class="ic-top"><div><div class="ic-name">Dār Ḥafṣah<span class="ic-ar notranslate" translate="no" lang="ar">دار حفصة</span></div></div><span class="ic-badge" style="background:rgba(220,232,219,.15);color:var(--mint);border-color:var(--mint-border)">Sisters Only</span></div>
-        <div class="ic-meta"><span><strong>$50</strong>/level</span><span>24 levels</span><span>Most affordable</span></div>
-        <p class="ic-desc">Female-only institute in District 10. Exceptional teachers, warm staff. "It's like they only hire sweethearts." The best option for sisters.</p>
+        <div class="ic-top"><div><div class="ic-name">Dār Ḥafṣah<span class="ic-ar notranslate" translate="no" lang="ar">دار حفصة</span></div></div><span class="ic-badge" style="background:rgba(232,223,196,.15);color:var(--mint);border-color:var(--mint-border)">Sisters Only</span></div>
+        <div class="ic-meta"><span><strong>$50</strong>/level</span><span>24 levels</span><span>Confirm fees with the centre</span></div>
+        <p class="ic-desc">Female-only institute in District 10. Students describe the teachers and staff as welcoming.</p>
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-quran.html'">
@@ -639,13 +643,14 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
     </div>
   </div>
   <div class="inst-scroll-hint">← Drag to scroll through all institutes →</div>
+  <p class="inst-scroll-hint" style="margin-top:6px">Institute prices are subject to change. We update them regularly and do our best to keep them accurate, but please confirm the current fees with the institute before you enrol.</p>
 </div>
 
 <!-- TESTIMONIAL ROTATOR -->
 <div class="quote-section">
   <div class="quote-geo">
     <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
-      <defs><pattern id="geo2" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse"><g fill="none" stroke="#DCE8DB" stroke-width="0.5"><polygon points="40,4 47,20 64,20 51,31 56,48 40,38 24,48 29,31 16,20 33,20"/></g></pattern></defs>
+      <defs><pattern id="geo2" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse"><g fill="none" stroke="#EADFC4" stroke-width="0.5"><polygon points="40,4 47,20 64,20 51,31 56,48 40,38 24,48 29,31 16,20 33,20"/></g></pattern></defs>
       <rect width="100%" height="100%" fill="url(#geo2)"/>
     </svg>
   </div>
@@ -662,22 +667,6 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
   </div>
 </div>
 
-<!-- SERVICES TEASER -->
-<div class="svc-section" id="services">
-  <div class="wrap">
-    <div class="section-header reveal">
-      <span class="eyebrow">Our Services</span>
-      <h2>Want some of it done with you?</h2>
-      <p class="section-lead">From a single call to full support on the ground — from someone who studied in Cairo for almost two years. You pay landlords and institutes directly; we never hold your money.</p>
-    </div>
-    <div class="svc-grid reveal">
-      <a class="svc-card" href="services.html?service=essential#enquire"><span class="svc-k">Essential</span><h3>1-to-1 Guidance Call</h3><div class="svc-price">£30<small>/ $40</small></div><p>Straight answers about your own situation: your first weeks, your budget and which institutes to look at.</p><span class="svc-go">Enquire →</span></a>
-      <a class="svc-card" href="services.html?service=standard#enquire"><span class="svc-k">Standard</span><h3>Housing &amp; Institute Matching</h3><div class="svc-price">£150<small>/ $200</small></div><p>We find and check housing in person, introduce you to the landlord, and match you with the right institute.</p><span class="svc-go">Enquire →</span></a>
-      <a class="svc-card hl" href="services.html?service=premium#enquire"><span class="svc-k">Premium</span><h3>Full Concierge</h3><div class="svc-price">£295<small>/ $395</small></div><p>Everything in Standard, plus institute booking, airport pickup, SIM and iqāmah help, and intensive support through your first month.</p><span class="svc-go">Enquire →</span></a>
-    </div>
-    <div class="svc-foot"><a class="btn-mint" href="services.html">See all services</a><span>Family add-on available · No payment until we have agreed the details</span></div>
-  </div>
-</div>
 
 <!-- CTA -->
 <div class="cta-section">
@@ -694,7 +683,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </div>
 
 <!-- COMMUNITY -->
-<div class="community-section" id="community">
+<div class="lt community-section" id="community">
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">Community</span>
@@ -814,15 +803,15 @@ var pathContent={
         '<strong>Gardenia City Compound</strong> — gated, quiet, closest to Nasr City institutes',
         '<strong>Rehab City</strong> — larger compound, 20 min from institutes, excellent for families',
         '<strong>New Cairo / Tagammou</strong> — most Western feel, furthest out, most expensive',
-        'Budget <strong>£200–400/month</strong> for a proper family apartment',
+        'Budget <strong>£200–400/month</strong> for a proper family apartment (student-reported, historical)',
         'Avoid standard student flats — not designed for families'
       ]},
       {title:'Budget Reality',items:[
         'Family accommodation is 2–3x the cost of a solo student\'s share',
         'Food costs scale with family size — budget separately per person',
         'Fajr Centre suits families well — flexible timings, multiple formats',
-        'Visa renewals needed for <strong>each</strong> family member (~$200 each)',
-        'Total: <strong>£800–1,500+/month</strong> depending on family size and area'
+        'Visa renewals needed for <strong>each</strong> family member — check current fees',
+        'Total: <strong>£800–1,500+/month</strong> depending on family size and area (student-reported, historical)'
       ]},
       {title:'Practical Points',items:[
         'Children\'s schooling: Egyptian schools or homeschooling are the main options',
@@ -849,16 +838,16 @@ var pathContent={
         'Fix Qurʾān reading and tajwīd issues before arriving — easier at home'
       ]},
       {title:'Best Institutes for You',items:[
-        '<strong>Fajr Centre</strong> — Level 0 available, beginner-friendly, currently $91/level',
+        '<strong>Fajr Centre</strong> — Level 0 available, beginner-friendly — confirm current fees with the centre',
         '<strong>Raseel</strong> — small classes, patient teachers, projector-based lessons',
         '<strong>Lisān al-ʿArab</strong> — immersive, starts from complete beginner',
         '<strong>Al-Ibānah</strong> — requires more time and effort from the student; some prior experience is recommended before attending'
       ]},
       {title:'Housing & Community',items:[
-        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong>',
+        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong> (student-reported, historical)',
         'Join the Brothers Egypt Support WhatsApp group immediately',
         'Never leave home without your iqāmah and passport',
-        'Budget <strong>£400–600/month</strong> total for a lean solo lifestyle'
+        'Student-reported budget of about <strong>£400–600/month</strong> for a lean solo lifestyle (historical; confirm current costs)'
       ]}
     ],
     note:'Plan for at least 6 months — one semester alone teaches very little. Students who commit for a full year consistently say it was the best decision of their lives.',
@@ -879,16 +868,16 @@ var pathContent={
         'Consider adding <strong>private tuition</strong> alongside your markaz for faster progress'
       ]},
       {title:'Housing',items:[
-        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong>',
+        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong> (student-reported, historical)',
         'Look for rooms via student WhatsApp groups first',
         'Upper floors are quieter — request them specifically',
         'Bills usually included in Nasr City rentals'
       ]},
       {title:'Safety & Community',items:[
         'Join the Brothers Egypt Support WhatsApp group immediately',
-        'White vans (plain-clothes police) — locations shared daily in groups',
+        'Keep your documents in order and know your embassy\'s emergency number',
         'Be good to your neighbours — prevents complaints',
-        'Budget <strong>£450–650/month</strong> including added tuition'
+        'Budget <strong>£450–650/month</strong> including added tuition (student-reported, historical)'
       ]}
     ],
     note:'Commit to one markaz rather than switching — consistency matters more than finding the "perfect" institute. Furqān is consistently rated best for advanced progress.',
@@ -945,9 +934,9 @@ var pathContent={
         'Connect with sisters already in Cairo before you arrive'
       ]},
       {title:'Budget',items:[
-        'Private room recommended over shared flats: <strong>£100–150/month</strong>',
+        'Private room recommended over shared flats: <strong>£100–150/month</strong> (student-reported, historical)',
         'Dār Ḥafṣah tuition at $50/level is well below the guide average',
-        'Total: <strong>£400–550/month</strong> for a solo sister\'s lifestyle'
+        'Total: <strong>£400–550/month</strong> for a solo sister\'s lifestyle (student-reported, historical)'
       ]}
     ],
     note:'Sisters consistently say connecting with the community before arriving — not after — made the biggest difference to how smooth their first month was.',

@@ -174,14 +174,14 @@ function computeBudget(tier){
   if(calcPath === 'solo'){
     var override = document.getElementById('rentOverrideOn').checked;
     if(override){
-      housing = +document.getElementById('rentOverride').value || 0;
+      housing = Math.max(0, +document.getElementById('rentOverride').value || 0);
     } else {
       var area = document.getElementById('area').value;
       var sharing = document.getElementById('sharing').value; // 'shared' or 'private'
       housing = calcCategory(d.housing[area][sharing], tier);
     }
   } else {
-    housing = segState.famContrib==='yes' ? (+document.getElementById('famRent').value || 0) : 0;
+    housing = segState.famContrib==='yes' ? Math.max(0, +document.getElementById('famRent').value || 0) : 0;
   }
 
   // ── FOOD ──
@@ -200,7 +200,7 @@ function computeBudget(tier){
   var arabic = 0;
   var arabicOverride = document.getElementById('arabicOverrideOn').checked;
   if(arabicOverride){
-    arabic = +document.getElementById('arabicOverride').value || 0;
+    arabic = Math.max(0, +document.getElementById('arabicOverride').value || 0);
   } else {
     var arabicVal = document.getElementById('arabicInst').value;
     arabic = d.arabicInstitutes[arabicVal];
@@ -210,7 +210,7 @@ function computeBudget(tier){
   var quran = 0;
   var quranOverride = document.getElementById('quranOverrideOn').checked;
   if(quranOverride){
-    quran = +document.getElementById('quranOverride').value || 0;
+    quran = Math.max(0, +document.getElementById('quranOverride').value || 0);
   } else {
     var quranVal = document.getElementById('quranStudy').value;
     quran = d.quran[quranVal];
@@ -234,7 +234,7 @@ function computeBudget(tier){
 function computeSetup(){
   var d = EGYPT_COST_DATA.setup;
   var rentOverride = document.getElementById('rentOverrideOn').checked;
-  var haveOverrideVal = +document.getElementById('rentOverride').value || 0;
+  var haveOverrideVal = Math.max(0, +document.getElementById('rentOverride').value || 0);
 
   var housingRangeLow = 0, housingRangeHigh = 0;
   if(calcPath === 'solo'){
