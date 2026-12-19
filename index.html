@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Al-Maslak al-Muyassar — Studying in Egypt</title>
-<meta name="description" content="The most complete guide for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo. Real pricing, institute reviews, housing and visa guides.">
+<meta name="description" content="A practical guide for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo. Real pricing, institute reviews, housing and visa guides.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +73,51 @@ a{color:inherit;text-decoration:none}
 .hero-scroll span{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase}
 .hero-scroll svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5;animation:bob 2.5s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+/* ── HOMEPAGE PALETTE LAYERS (Nile & Limestone) ──
+   Light sections reuse the same components with the ivory variables below.
+   Section tones: paper #F8F3E8 · parchment #F0E9D8 · sandstone #ECE2CB */
+.lt.paths-section,.lt.why-section,.lt.community-section{background:#F8F3E8}
+.lt.explore-section,.lt.inst-section{background:#F0E9D8}
+.lt.cta-section{background-color:#ECE2CB;background-image:linear-gradient(135deg,#F0E6D0 0%,#E9DEC4 100%)}
+.lt.why-section{border-top:1px solid #E3D9C2}
+.lt .why-visual-box{background:#FFFDF8;border-color:#DCCFB2}
+.lt .why-num{color:#1B4448;opacity:.05}
+.lt .big-tile{box-shadow:0 1px 2px rgba(27,68,72,.05)}
+.lt .big-tile:hover{background:#FFFDF8;box-shadow:0 10px 28px rgba(27,68,72,.10)}
+.lt .btn-outline{color:#1B4448;border-color:#C9BC9C}
+.lt .btn-outline:hover{border-color:#1B4448}
+/* At a glance */
+.hc-stat{display:grid;grid-template-columns:62px 1fr;align-items:start;gap:12px;padding:14px 0}
+.hc-val{text-align:left}
+.hc-ico{display:flex;align-items:center;height:2rem}
+.hc-ico svg{width:26px;height:26px;stroke:var(--mint);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hc-lbl b{display:block;font-weight:600;color:#F4EEDC;font-size:.88rem;margin-bottom:2px}
+.hc-go{display:block;margin-top:7px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint)}
+a.hc-stat{color:inherit;border-radius:8px;margin:0 -10px;padding:14px 10px;transition:background .15s}
+a.hc-stat:hover{background:rgba(232,223,196,.07)}
+a.hc-stat:hover .hc-go{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1100px){
+  .hero .hero-right{display:block;max-width:560px}
+  .hero-card{padding:20px 22px}
+}
+/* Path result modal (light) */
+.path-modal-overlay.lt .path-modal{box-shadow:0 30px 80px rgba(9,30,33,.35)}
+.path-modal-overlay.lt .modal-head{background:linear-gradient(180deg,#F0E9D8 0%,#FFFDF8 100%)}
+@media(min-width:760px){
+  .path-modal{max-width:860px}
+  .modal-body{display:grid;grid-template-columns:1fr 1fr;gap:6px 36px}
+  .modal-block{margin-bottom:22px}
+}
+.modal-note{border-left:3px solid #4C6A3A;background:#EEF2E4;color:#2F4527!important;font-style:normal!important;padding:10px 14px;border-radius:0 8px 8px 0}
+.fem-badge{display:inline-block;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:20px;background:#F7E6DD;color:#8A3E2A;border:1px solid #E3B8A0;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.inst-card.ic-fem{border-color:#E3B8A0;background:#FFFDF8}
+.ic-badge.fem-badge{background:#F7E6DD;color:#8A3E2A;border-color:#E3B8A0}
+/* Why Egypt subject card */
+.why-subjects{display:flex;flex-direction:column;gap:8px;font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:700;color:var(--mint);line-height:1.15}
+.why-subjects span+span{border-top:1px solid var(--mint-border);padding-top:8px}
+.why-big-small{font-size:2.7rem;white-space:nowrap}
+/* Testimonials: long quotes get a smaller size so they sit well */
+.quote-text.long{font-size:clamp(1.12rem,2vw,1.45rem);line-height:1.65}
 /* ── PATHS ── */
 /* Light sections: the same components, re-pointed at the ivory palette */
 .lt{--mu-raise:#F0E9D8;--mu-lift:rgba(27,68,72,.06);--mu:#F0E9D8;--mu-deep:#F8F3E8;--mu-mid:#FFFDF8;--mint:#1B4448;--mint-dim:rgba(27,68,72,.07);--mint-border:#DCCFB2;--gold:#7A5C1C;--gold-dim:rgba(122,92,28,.12);--ink:#1C2A2D;--ink-soft:#44575A;--ink-muted:#5D6A69}
@@ -331,7 +376,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Al-Maslak al-Muyassar">
 <meta property="og:title" content="Al-Maslak al-Muyassar — Studying in Egypt">
-<meta property="og:description" content="The most complete guide for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo.">
+<meta property="og:description" content="A practical guide for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo.">
 <meta property="og:url" content="https://almaslakalmuyasar.com/">
 <meta property="og:image" content="https://almaslakalmuyasar.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -378,7 +423,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <p class="hero-tr">"Whoever treads a path seeking knowledge,<br>Allah will make easy for him a path to Jannah."</p>
       <p class="hero-src">Ṣaḥīḥ Muslim 2699</p>
       <h1 class="hero-title">Your guide to seeking<br><em id="cycleWord">knowledge</em> in Egypt</h1>
-      <p class="hero-sub">The most complete resource for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo — built from real student experience on the ground.</p>
+      <p class="hero-sub">A practical guide for Western Muslims studying Arabic, Qurʾān and Islamic sciences in Cairo — built from real student experience on the ground.</p>
       <div class="hero-btns">
         <a href="#paths" class="btn-mint">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
@@ -393,9 +438,9 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
     <div class="hero-right">
       <div class="hero-card">
         <div class="hero-card-title">At a glance</div>
-        <div class="hc-stat"><span class="hc-val">12</span><span class="hc-lbl">Arabic &amp; Qurʾān institutes reviewed with real pricing &amp; schedules</span></div>
-        <div class="hc-stat"><span class="hc-val">Fees</span><span class="hc-lbl">Confirm current fees directly with each centre, including Dār Ḥafṣah (sisters)</span></div>
-        <div class="hc-stat"><span class="hc-val">£70</span><span class="hc-lbl">Shared room, student-reported (historical) — Nasr City</span></div>
+        <div class="hc-stat"><span class="hc-val">10+</span><span class="hc-lbl"><b>Arabic &amp; Qurʾān institutes</b>Compared side by side, with prices, levels and student feedback.</span></div>
+        <a class="hc-stat" href="https://chat.whatsapp.com/GwyrJdU7VjL0zTO4EpOgSM?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer"><span class="hc-val">10+</span><span class="hc-lbl"><b>Must-have student groups</b>Community, accommodation and property groups in one place. Find accommodation, ask questions and learn from experienced brothers. Join our growing community of Western students of knowledge travelling abroad.<span class="hc-go">Join on WhatsApp →</span></span></a>
+        <a class="hc-stat" href="tools.html#calculator"><span class="hc-val hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="18"/><line x1="8" y1="18" x2="12" y2="18"/></svg></span><span class="hc-lbl"><b>Data-informed budget calculator</b>Estimate your costs using real student-reported living expenses.<span class="hc-go">Open the calculator →</span></span></a>
         <div class="hc-stat"><span class="hc-val">9</span><span class="hc-lbl">Languages supported via built-in translate</span></div>
       </div>
     </div>
@@ -408,21 +453,12 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </div>
 
 <!-- PATHS -->
-<div class="paths-section" id="paths">
+<div class="lt paths-section" id="paths">
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">Find Your Path</span>
       <h2>Your situation shapes everything</h2>
-      <p class="section-lead">Answer a couple of quick questions and we'll tell you exactly what matters for your circumstances.</p>
-    </div>
-
-    <!-- STEP TRAIL -->
-    <div class="step-trail reveal" id="stepTrail">
-      <div class="step-dot active" id="trail-1"><span>1</span></div>
-      <div class="step-line" id="trail-line-1"></div>
-      <div class="step-dot" id="trail-2"><span>2</span></div>
-      <div class="step-line" id="trail-line-2"></div>
-      <div class="step-dot" id="trail-3"><span>3</span></div>
+      <p class="section-lead">Choose your situation and we'll show you what matters most before you travel.</p>
     </div>
 
     <!-- STEP 1: FAMILY OR SOLO -->
@@ -444,46 +480,11 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       </div>
     </div>
 
-    <!-- STEP 2: GENDER (solo only) -->
-    <div class="path-step" id="step-2">
-      <button class="step-back" onclick="goStep(1)"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>Back</button>
-      <div class="step-heading">Are you a brother or a sister?</div>
-      <div class="big-tiles">
-        <button class="big-tile" onclick="chooseGender('male')">
-          <div class="bt-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
-          <span class="bt-title">Brother</span>
-          <span class="bt-hint">Male student</span>
-        </button>
-        <button class="big-tile" onclick="chooseGender('female')">
-          <div class="bt-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
-          <span class="bt-title">Sister</span>
-          <span class="bt-hint">Female student</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- STEP 3: EXPERIENCE (solo only) -->
-    <div class="path-step" id="step-3">
-      <button class="step-back" onclick="goStep(2)"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>Back</button>
-      <div class="step-heading">Have you studied Arabic before?</div>
-      <div class="big-tiles">
-        <button class="big-tile" onclick="chooseExperience('beginner')">
-          <div class="bt-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-          <span class="bt-title">Complete Beginner</span>
-          <span class="bt-hint">Little or no Arabic yet</span>
-        </button>
-        <button class="big-tile" onclick="chooseExperience('experienced')">
-          <div class="bt-icon"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-          <span class="bt-title">Some Experience</span>
-          <span class="bt-hint">Studied before, ready to push further</span>
-        </button>
-      </div>
-    </div>
   </div>
 </div>
 
 <!-- RESULT MODAL -->
-<div class="path-modal-overlay" id="pathModalOverlay" onclick="if(event.target===this)closeModal()">
+<div class="lt path-modal-overlay" id="pathModalOverlay" onclick="if(event.target===this)closeModal()">
   <div class="path-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <button class="modal-close" onclick="closeModal()" aria-label="Close">
       <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -528,27 +529,27 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 </div>
 
 <!-- WHY EGYPT -->
-<div class="why-section">
+<div class="lt why-section">
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">Why Egypt</span>
-      <h2>A thousand years of scholarship</h2>
+      <h2>Egypt: a land of knowledge and scholarship</h2>
     </div>
     <div class="why-items">
       <div class="why-item reveal">
         <div class="why-text">
           <div class="why-icon-row"><div class="why-icon-box"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><span class="why-icon-label">Scholarship</span></div>
-          <h3 class="why-heading">Al-Azhar and a living tradition</h3>
-          <p class="why-body">Founded in 970 CE, Al-Azhar is one of the world's oldest universities. Cairo's scholarly tradition is continuous and living — teachers here trace their isnads back through generations of ʿulamāʾ. This is not a museum exhibit of Islamic learning; it is the real thing.</p>
+          <h3 class="why-heading">A living tradition of Islamic learning</h3>
+          <p class="why-body">Egypt has long been associated with Islamic scholarship, and Cairo remains a place where Arabic and the Islamic sciences are taught every day. Students come to build their Arabic, to memorise and recite the Qurʾān and study its sciences, and to learn the Islamic sciences from knowledgeable teachers. Teachers and institutions differ in their approach, so choose them with care — helping you do that is what this guide is for.</p>
         </div>
-        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">970</span><span class="why-big-lbl">CE — Year Al-Azhar was founded</span></div></div>
+        <div class="why-visual"><div class="why-visual-box"><div class="why-subjects"><span>Arabic</span><span>Qurʾān &amp; its sciences</span><span>Islamic sciences</span></div><span class="why-big-lbl" style="margin-top:14px">What students come to study</span></div></div>
         <span class="why-num">01</span>
       </div>
       <div class="why-item reveal">
         <div class="why-text">
           <div class="why-icon-row"><div class="why-icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div><span class="why-icon-label">Immersion</span></div>
           <h3 class="why-heading">Arabic surrounds you in every direction</h3>
-          <p class="why-body">Every shop, street, conversation, and argument is in Arabic. The daily immersion accelerates progress in ways no classroom in a Western country can replicate. You will absorb more in six months of living in Nasr City than in two years of weekly lessons at home.</p>
+          <p class="why-body">Every shop, street, conversation and argument is in Arabic. Living surrounded by the language gives you daily practice that is hard to find at home, and many students say it sped up their progress. How far you get still depends on your effort, your teachers and how long you stay.</p>
         </div>
         <div class="why-visual"><div class="why-visual-box"><span class="why-big-num notranslate" translate="no" lang="ar" style="font-family:'Amiri',serif;font-size:3.5rem;direction:rtl">عربي</span><span class="why-big-lbl">Every sign, every conversation</span></div></div>
         <span class="why-num">02</span>
@@ -556,19 +557,19 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <div class="why-item reveal">
         <div class="why-text">
           <div class="why-icon-row"><div class="why-icon-box"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="why-icon-label">Affordability</span></div>
-          <h3 class="why-heading">Exceptional value against UK tuition costs</h3>
-          <p class="why-body">Student-reported figures (historical, not confirmed): institute fees around $50–200 per level, shared accommodation from about £70/month, and living costs of about £400–600/month for a solo student. Prices change, so check before you plan. For comparison, UK university tuition alone runs about £9,250 a year — a full year of study, housing and living costs in Cairo can come in below that figure.</p>
+          <h3 class="why-heading">Good value compared with studying in the UK</h3>
+          <p class="why-body">Students report institute fees of roughly $50–200 per level, shared student accommodation from around £90 a month, and total living costs of about £400–600 a month for a lean solo lifestyle. These are approximate and prices change, so check before you plan. As an illustration only: UK university tuition in England alone can be up to £9,790 a year (2026/27). Depending on your choices, a year of study and living in Cairo may cost less than that, but your own costs will vary.</p>
         </div>
-        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">£70</span><span class="why-big-lbl">Shared room per month — student-reported, historical</span></div></div>
+        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num why-big-small">From ~£90</span><span class="why-big-lbl">a month — shared student accommodation (approximate starting estimate)</span></div></div>
         <span class="why-num">03</span>
       </div>
       <div class="why-item reveal">
         <div class="why-text">
           <div class="why-icon-row"><div class="why-icon-box"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><span class="why-icon-label">Community</span></div>
           <h3 class="why-heading">A global brotherhood and sisterhood</h3>
-          <p class="why-body">Students from France, Russia, Norway, Indonesia, the UK and USA study side by side in Nasr City. The bonds formed here last a lifetime. Experienced students guide newcomers, share housing leads, and warn of safety updates daily. The community is the infrastructure.</p>
+          <p class="why-body">Students from France, Russia, Norway, Indonesia, the UK and USA study side by side in Nasr City. Many of the friendships made here last well beyond the course. Experienced students guide newcomers, share housing leads and pass on practical updates — the community is a big part of what makes the move work.</p>
         </div>
-        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">20+</span><span class="why-big-lbl">Nationalities in the student community</span></div></div>
+        <div class="why-visual"><div class="why-visual-box"><span class="why-big-num">10+</span><span class="why-big-lbl">Must-have groups, from community chats to accommodation and property listings</span></div></div>
         <span class="why-num">04</span>
       </div>
     </div>
@@ -580,8 +581,8 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
   <div class="wrap">
     <div class="section-header reveal">
       <span class="eyebrow">Institutes</span>
-      <h2>Twelve institutes reviewed in detail</h2>
-      <p class="section-lead">Eight Arabic and four Qurʾān institutes, with real pricing, session schedules, student reviews and photos. Scroll to explore.</p>
+      <h2>10+ institutes reviewed in detail</h2>
+      <p class="section-lead">Arabic and Qurʾān institutes, with real pricing, session schedules, student reviews and photos. Scroll to explore.</p>
     </div>
   </div>
   <div class="inst-strip-wrap" id="instStrip">
@@ -601,13 +602,13 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
       <div class="inst-card" onclick="location.href='institutes-arabic.html#raseel'">
         <div class="ic-top"><div><div class="ic-name">Raseel<span class="ic-ar notranslate" translate="no" lang="ar">مركز راسيل</span></div></div><span class="ic-badge">Grammar + Speaking</span></div>
         <div class="ic-meta"><span><strong>~2,500 EGP</strong>/level</span><span>16 levels</span><span>Discounts vary</span></div>
-        <p class="ic-desc">Teachers with 10+ years at Ibānah or Furqān. Small classes, projector lessons, daily homework corrected next day.</p>
+        <p class="ic-desc">Similar to Ibānah and Furqān, and popular among French-speaking students.</p>
         <span class="ic-link">Full details + app <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#furqan'">
-        <div class="ic-top"><div><div class="ic-name">Markaz Furqān<span class="ic-ar notranslate" translate="no" lang="ar">مركز الفرقان</span></div></div><span class="ic-badge">Highly Rated</span></div>
+        <div class="ic-top"><div><div class="ic-name">Markaz Furqān<span class="ic-ar notranslate" translate="no" lang="ar">مركز الفرقان</span></div></div><span class="ic-badge">Ibānah-style</span></div>
         <div class="ic-meta"><span><strong>3,000 EGP</strong>/level</span><span>~5 weeks</span><span>~90 pg books</span></div>
-        <p class="ic-desc">Often recommended by students for advanced study. Everyday vocab first, religious vocab later. No overload. Rest between levels.</p>
+        <p class="ic-desc">Similar curriculum to Ibānah, but more affordable. It is relatively new compared with Ibānah. Everyday vocabulary first, religious vocabulary later, with rest between levels.</p>
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
       <div class="inst-card" onclick="location.href='institutes-arabic.html#lisan'">
@@ -628,8 +629,8 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
         <p class="ic-desc">One of the few marākiz offering both Arabic and Qurʾān programmes. Attentive, interactive teaching style.</p>
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
       </div>
-      <div class="inst-card ic-sisters" onclick="location.href='institutes-arabic.html#darhafsah'">
-        <div class="ic-top"><div><div class="ic-name">Dār Ḥafṣah<span class="ic-ar notranslate" translate="no" lang="ar">دار حفصة</span></div></div><span class="ic-badge" style="background:rgba(232,223,196,.15);color:var(--mint);border-color:var(--mint-border)">Sisters Only</span></div>
+      <div class="inst-card ic-sisters ic-fem" onclick="location.href='institutes-arabic.html#darhafsah'">
+        <div class="ic-top"><div><div class="ic-name">Dār Ḥafṣah<span class="ic-ar notranslate" translate="no" lang="ar">دار حفصة</span></div></div><span class="ic-badge fem-badge" style="margin:0">For female students</span></div>
         <div class="ic-meta"><span><strong>$50</strong>/level</span><span>24 levels</span><span>Confirm fees with the centre</span></div>
         <p class="ic-desc">Female-only institute in District 10. Students describe the teachers and staff as welcoming.</p>
         <span class="ic-link">Full details <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
@@ -656,8 +657,8 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
   </div>
   <div class="quote-inner">
     <span class="quote-marks">"</span>
-    <p class="quote-text" id="qText">The best markaz for pushing hard in the Arabic language, especially at higher levels. No overload, vocabulary is introduced little by little.</p>
-    <div class="quote-source" id="qSrc">Student at Markaz Furqān · France</div>
+    <p class="quote-text long" id="qText">Studying at Markaz Al-Ibaanah has been one of the most beneficial experiences of my journey. In my opinion, the teachers are among the best in Egypt: their lessons are interactive, and they explain even complex grammatical concepts with remarkable clarity. Just as valuable is the emphasis on adab and personal development alongside Arabic. I came away with stronger language skills and felt that my iman had been strengthened too.</p>
+    <div class="quote-source" id="qSrc">UK Graduate · Markaz Al-Ibaanah</div>
     <div class="quote-dots">
       <button class="quote-dot active" onclick="setQuote(0)" aria-label="Quote 1"></button>
       <button class="quote-dot" onclick="setQuote(1)" aria-label="Quote 2"></button>
@@ -669,7 +670,7 @@ h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4vw,3rem);font-we
 
 
 <!-- CTA -->
-<div class="cta-section">
+<div class="lt cta-section">
   <div class="cta-border"></div>
   <div class="cta-inner">
     <span class="eyebrow">Start Here</span>
@@ -753,46 +754,20 @@ if(cycleEl){
 }
 
 // ── PATH SYSTEM ──
-var primaryChoice=null, genderChoice=null;
-
-function updateTrail(step, doneUpTo){
-  for(var i=1;i<=3;i++){
-    var dot=document.getElementById('trail-'+i);
-    dot.classList.remove('active','done');
-    if(i<step) dot.classList.add('done');
-    else if(i===step) dot.classList.add('active');
-  }
-  var l1=document.getElementById('trail-line-1'), l2=document.getElementById('trail-line-2');
-  l1.classList.toggle('done', step>1);
-  l2.classList.toggle('done', step>2);
-}
+// Two options only: Solo Student or Travelling with Family. Female-only centres are labelled in the results.
+var primaryChoice=null;
 
 function goStep(n){
   document.querySelectorAll('.path-step').forEach(function(s){s.classList.remove('active');});
-  document.getElementById('step-'+n).classList.add('active');
-  updateTrail(n);
+  var st=document.getElementById('step-'+n); if(st) st.classList.add('active');
 }
 
 function choosePrimary(choice){
   primaryChoice=choice;
-  if(choice==='family'){
-    showResult('family');
-  } else {
-    // solo -> ask gender
-    // relabel trail to reflect 3-step solo flow (already 3 dots default)
-    goStep(2);
-  }
+  showResult(choice==='family'?'family':'solo');
 }
 
-function chooseGender(g){
-  genderChoice=g;
-  goStep(3);
-}
-
-function chooseExperience(exp){
-  showResult('solo-'+genderChoice+'-'+exp);
-}
-
+var FEM='<span class="fem-badge">For female students</span>';
 var pathContent={
   family:{
     arabic:'مع الأهل',
@@ -801,10 +776,11 @@ var pathContent={
     blocks:[
       {title:'Where to Live',items:[
         '<strong>Gardenia City Compound</strong> — gated, quiet, closest to Nasr City institutes',
-        '<strong>Rehab City</strong> — larger compound, 20 min from institutes, excellent for families',
+        '<strong>Rehab City</strong> — larger compound, about 20 min from institutes, popular with families',
         '<strong>New Cairo / Tagammou</strong> — most Western feel, furthest out, most expensive',
-        'Budget <strong>£200–400/month</strong> for a proper family apartment (student-reported, historical)',
-        'Avoid standard student flats — not designed for families'
+        'Family apartment: about <strong>£275–£400/month</strong> for accommodation alone — an approximate estimate, not a guaranteed price',
+        'The rent depends on the area, furnishing, size and number of occupants, the property\'s condition and its facilities',
+        'Avoid standard student flats — they are not designed for families'
       ]},
       {title:'Budget Reality',items:[
         'Family accommodation is 2–3x the cost of a solo student\'s share',
@@ -820,129 +796,60 @@ var pathContent={
         'Connect with other families in Egypt <strong>before you leave</strong>'
       ]}
     ],
-    note:'Families consistently say the adjustment is harder than expected but deeply worth it. The key decision is choosing the right area from day one.',
+    note:'Families often say the adjustment is harder than expected but worth it. The key decision is choosing the right area from day one.',
     ctas:[
       {label:'Housing Guide',href:'housing.html',primary:true},
       {label:'Family Budget',href:'tools.html#calculator',primary:false}
     ]
   },
-  'solo-male-beginner':{
-    arabic:'الأخ المبتدئ',
-    title:'Solo Brother — Complete Beginner',
-    subtitle:'The right preparation and institute choice makes all the difference when you\'re starting from zero.',
+  solo:{
+    arabic:'وحدي',
+    title:'Solo Student',
+    subtitle:'Whether you are starting from zero or already have some Arabic, here is what matters most when you travel on your own.',
     blocks:[
       {title:'Prepare Before You Go',items:[
-        'Complete <strong>Madinah Book 1</strong> or <strong>Bayna Yadayk Level 1</strong> before travelling',
-        'This unlocks more institutes and ensures you benefit from day one',
-        'A local teacher for a few months before going is the best investment you can make',
-        'Fix Qurʾān reading and tajwīd issues before arriving — easier at home'
+        'Get comfortable <strong>reading Arabic script</strong> and practise <strong>writing</strong> the letters',
+        'Learn some <strong>basic vocabulary</strong>, greetings and everyday expressions',
+        'Work on your <strong>Qurʾān reading</strong> — you can then develop your recitation and tajwīd with qualified teachers in Egypt',
+        'A little introductory study in your spare time goes a long way: settling in is easier, everyday conversations feel less daunting, and a stronger foundation may help you start at a higher level and progress faster, depending on your placement'
       ]},
-      {title:'Best Institutes for You',items:[
+      {title:'Starting From the Beginning',items:[
         '<strong>Fajr Centre</strong> — Level 0 available, beginner-friendly — confirm current fees with the centre',
-        '<strong>Raseel</strong> — small classes, patient teachers, projector-based lessons',
         '<strong>Lisān al-ʿArab</strong> — immersive, starts from complete beginner',
         '<strong>Al-Ibānah</strong> — requires more time and effort from the student; some prior experience is recommended before attending'
       ]},
-      {title:'Housing & Community',items:[
-        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong> (student-reported, historical)',
-        'Join the Brothers Egypt Support WhatsApp group immediately',
-        'Never leave home without your iqāmah and passport',
-        'Student-reported budget of about <strong>£400–600/month</strong> for a lean solo lifestyle (historical; confirm current costs)'
-      ]}
-    ],
-    note:'Plan for at least 6 months — one semester alone teaches very little. Students who commit for a full year consistently say it was the best decision of their lives.',
-    ctas:[
-      {label:'Compare Institutes',href:'institutes.html',primary:true},
-      {label:'Pre-Departure Checklist',href:'tools.html#checklist',primary:false}
-    ]
-  },
-  'solo-male-experienced':{
-    arabic:'الأخ المتقدم',
-    title:'Solo Brother — Some Experience',
-    subtitle:'With a foundation already in place, the right institute can push your Arabic significantly further.',
-    blocks:[
-      {title:'Best Institutes for You',items:[
-        '<strong>Al-Ibānah</strong> — the most rigorous grammar programme, deep Naḥw and Ṣarf',
-        '<strong>Markaz Furqān</strong> — rated best by students for pushing higher levels',
-        '<strong>Raseel</strong> — teachers with 10+ years at Ibānah or Furqān, smaller classes',
-        'Consider adding <strong>private tuition</strong> alongside your markaz for faster progress'
+      {title:'If You Already Have Some Arabic',items:[
+        '<strong>Al-Ibānah</strong> — a strong grammar focus, with in-depth Naḥw and Ṣarf',
+        '<strong>Markaz Furqān</strong> — similar curriculum to Ibānah, but more affordable; it is relatively new compared with Ibānah',
+        '<strong>Raseel</strong> — similar to Ibānah and Furqān, and popular among French-speaking students',
+        'Consider adding <strong>private tuition</strong> alongside your markaz if you want extra support'
+      ]},
+      {title:'For Sisters',items:[
+        FEM+'<strong>Dār Ḥafṣah</strong> — female-only Arabic institute in District 10, Nasr City · 24 levels · $50/level (confirm current fees) · testing fee 200–250 EGP, no registration fee · Instagram <strong>@dar.hafsah4arabic</strong>',
+        '<strong>Fajr Centre</strong> — separate female classes, starting 30 min after the male slots: 8:30am, 11:15am, 2:00pm',
+        '<strong>Markaz Ibānah</strong> — some gender-segregated accommodation (confirm in advance)',
+        'Most marākiz accept sisters — always call ahead to confirm arrangements',
+        'Travelling with a maḥram is the recommended and safest approach',
+        'Ask in sisters\' groups for female-friendly accommodation; Gardenia City Compound is a gated, quieter option'
       ]},
       {title:'Housing',items:[
-        'Shared flat in Nasr City Districts 8–10: <strong>£70–100/month</strong> (student-reported, historical)',
-        'Look for rooms via student WhatsApp groups first',
-        'Upper floors are quieter — request them specifically',
-        'Bills usually included in Nasr City rentals'
+        'Shared student accommodation in Nasr City (Districts 8–10): about <strong>£90–£150/month</strong> for accommodation alone — an approximate estimate, not a guaranteed price',
+        'The rent depends on the area, furnishing, how many people share, the property\'s condition and facilities, and your own arrangements',
+        'Look for rooms through the student WhatsApp and Telegram groups first, and view before you pay',
+        '<strong>Bills may be included</strong> — confirm with the landlord exactly which utilities are covered'
       ]},
-      {title:'Safety & Community',items:[
-        'Join the Brothers Egypt Support WhatsApp group immediately',
+      {title:'Community & Budget',items:[
+        'Join the student community groups before you arrive — brothers\' and sisters\' groups are listed on the Community page',
         'Keep your documents in order and know your embassy\'s emergency number',
-        'Be good to your neighbours — prevents complaints',
-        'Budget <strong>£450–650/month</strong> including added tuition (student-reported, historical)'
+        'Be considerate with your neighbours',
+        'Total living costs students report: about <strong>£400–600/month</strong> for a lean solo lifestyle, or about <strong>£450–650</strong> with private tuition added (confirm current costs)'
       ]}
     ],
-    note:'Commit to one markaz rather than switching — consistency matters more than finding the "perfect" institute. Furqān is consistently rated best for advanced progress.',
+    note:'Many students recommend planning for at least six months, and those who stay a full year often say it was worth it. Commit to one markaz rather than switching — consistency matters more than finding the "perfect" institute.',
     ctas:[
       {label:'Compare Institutes',href:'institutes.html',primary:true},
-      {label:'Full Guide',href:'#explore',primary:false}
-    ]
-  },
-  'solo-female-beginner':{
-    arabic:'الأخت المبتدئة',
-    title:'Solo Sister — Complete Beginner',
-    subtitle:'There is now a dedicated, highly-praised institute built specifically for sisters starting from scratch.',
-    blocks:[
-      {title:'Dār Ḥafṣah — Recommended First Choice',items:[
-        'Female-only Arabic institute · District 10, Nasr City',
-        '<strong>24 levels</strong> · <strong>$50/level</strong> — most affordable in this guide',
-        'Testing fee 200–250 EGP · no registration fee',
-        'Praised for exceptionally warm, caring teachers and admin',
-        'Contact: Instagram <strong>@dar.hafsah4arabic</strong>'
-      ]},
-      {title:'Prepare Before You Go',items:[
-        'Complete <strong>Madinah Book 1</strong> or <strong>Bayna Yadayk Level 1</strong> if you can',
-        'A local teacher for a few months before going makes a huge difference',
-        'Fix Qurʾān reading and tajwīd issues before arriving'
-      ]},
-      {title:'Accommodation & Safety',items:[
-        'Ask in sisters\' groups for female-friendly accommodation in Nasr City',
-        'Travelling with a maḥram is the recommended and safest approach',
-        'Gardenia City Compound is a good gated option for sisters',
-        'Connect with sisters already in Cairo <strong>before you arrive</strong>'
-      ]}
-    ],
-    note:'Dār Ḥafṣah at $50/level with 24 levels is exceptional value in a dedicated female-only environment — reach out on Instagram before making any decisions.',
-    ctas:[
-      {label:'View All Institutes',href:'institutes.html',primary:true},
-      {label:'FAQ — Sisters',href:'faq.html',primary:false}
-    ]
-  },
-  'solo-female-experienced':{
-    arabic:'الأخت المتقدمة',
-    title:'Solo Sister — Some Experience',
-    subtitle:'With a foundation already built, here\'s where to go deeper as a sister studying alone.',
-    blocks:[
-      {title:'Institute Options',items:[
-        '<strong>Dār Ḥafṣah</strong> — 24 levels, $50/level, female-only, warm and structured',
-        '<strong>Fajr Centre</strong> — female classes start 30 min after male slots: 8:30am, 11:15am, 2:00pm',
-        '<strong>Markaz Ibānah</strong> — some gender-segregated accommodation (confirm in advance)',
-        'Most marākiz accept sisters — always call ahead to confirm arrangements'
-      ]},
-      {title:'Accommodation & Safety',items:[
-        'Ask in sisters\' WhatsApp groups for female-friendly accommodation',
-        'Travelling with a maḥram is the recommended and safest approach',
-        'Gardenia City Compound — gated, quieter environment',
-        'Connect with sisters already in Cairo before you arrive'
-      ]},
-      {title:'Budget',items:[
-        'Private room recommended over shared flats: <strong>£100–150/month</strong> (student-reported, historical)',
-        'Dār Ḥafṣah tuition at $50/level is well below the guide average',
-        'Total: <strong>£400–550/month</strong> for a solo sister\'s lifestyle (student-reported, historical)'
-      ]}
-    ],
-    note:'Sisters consistently say connecting with the community before arriving — not after — made the biggest difference to how smooth their first month was.',
-    ctas:[
-      {label:'View All Institutes',href:'institutes.html',primary:true},
-      {label:'FAQ — Sisters',href:'faq.html',primary:false}
+      {label:'Budget Calculator',href:'tools.html#calculator',primary:false},
+      {label:'Community Groups',href:'community.html',primary:false}
     ]
   }
 };
@@ -977,7 +884,7 @@ function closeModal(){
 
 function restartPaths(){
   closeModal();
-  primaryChoice=null;genderChoice=null;
+  primaryChoice=null;
   goStep(1);
   document.getElementById('paths').scrollIntoView({behavior:'smooth'});
 }
@@ -988,6 +895,7 @@ document.addEventListener('keydown',function(e){
 
 // ── QUOTES ROTATOR ──
 var quotes=[
+  {text:"Studying at Markaz Al-Ibaanah has been one of the most beneficial experiences of my journey. In my opinion, the teachers are among the best in Egypt: their lessons are interactive, and they explain even complex grammatical concepts with remarkable clarity. Just as valuable is the emphasis on adab and personal development alongside Arabic. I came away with stronger language skills and felt that my iman had been strengthened too.",src:"UK Graduate · Markaz Al-Ibaanah"},
   {text:"The best markaz for pushing hard in the Arabic language, especially at higher levels. No overload, vocabulary is introduced little by little.",src:"Student at Markaz Furqān · France"},
   {text:"Incredible well-trained teachers and the best admins — they help with all issues, really listen and love feedback. The vibe can only be described as warm.",src:"Sister at Dār Ḥafṣah · UK"},
   {text:"The classes aren't overcrowded and there's a real closeness with the teachers. I've seen good progress, alhamdulillāh.",src:"Student at Markaz Raseel · France"},
@@ -1001,11 +909,26 @@ function setQuote(i){
   qT.style.opacity=0;qS.style.opacity=0;
   setTimeout(function(){
     qT.textContent=quotes[i].text;
+    qT.classList.toggle('long',quotes[i].text.length>220);
     qS.textContent=quotes[i].src;
     qT.style.opacity=1;qS.style.opacity=1;
   },250);
   document.querySelectorAll('.quote-dot').forEach(function(d,j){d.classList.toggle('active',j===i);});
 }
+(function(){
+  var box=document.querySelector('.quote-dots'); if(!box) return;
+  box.innerHTML=quotes.map(function(q,k){return '<button class="quote-dot'+(k===0?' active':'')+'" onclick="setQuote('+k+')" aria-label="Testimonial '+(k+1)+' of '+quotes.length+'"></button>';}).join('');
+  // keep the section height steady while quotes rotate
+  var qT=document.getElementById('qText');
+  function fit(){
+    var keep=qT.textContent, keepLong=qT.classList.contains('long'), h=0;
+    qT.style.minHeight='';
+    quotes.forEach(function(q){qT.textContent=q.text;qT.classList.toggle('long',q.text.length>220);h=Math.max(h,qT.offsetHeight);});
+    qT.textContent=keep; qT.classList.toggle('long',keepLong); qT.style.minHeight=h+'px';
+  }
+  fit(); window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+})();
 document.getElementById('qText').style.transition='opacity .25s';
 document.getElementById('qSrc').style.transition='opacity .25s';
 setInterval(function(){setQuote((qIdx+1)%quotes.length);},5500);
