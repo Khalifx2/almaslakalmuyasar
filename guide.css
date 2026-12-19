@@ -257,8 +257,10 @@ strong{color:var(--ink);font-weight:600}
 /* ── PROTECT ARABIC FROM TRANSLATION ── */
 .notranslate,[translate="no"],[lang="ar"]{
   -webkit-transform:none!important;
-  font-family:inherit!important;
 }
+/* Arabic text always uses Amiri. :where() has zero specificity, so any
+   component that sets its own Arabic font (e.g. .card-name-ar) still wins. */
+:where([lang="ar"]){font-family:"Amiri",serif}
 /* ── FOOTER ── */
 /* ── DIVIDER ── */
 .ornament{display:flex;align-items:center;gap:12px;margin:32px 0}

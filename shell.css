@@ -66,6 +66,17 @@ font[style]{background:none!important;box-shadow:none!important;color:inherit!im
 }
 @media(min-width:1024px){.sn-panel{display:none!important}}
 @media(max-width:420px){.sn-brand-en{display:none}}
+/* Brand: always use Amiri for the Arabic name. guide.css's translation guard
+   ([lang="ar"]{font-family:inherit!important}) was replacing it with a boxy
+   fallback on guide pages; these selectors are more specific, so they win. */
+.sn .sn-brand-ar,.sf .sf-brand-ar,.sf .sf-dua{font-family:"Amiri",serif!important}
+/* Brand spacing on tablet and desktop: give the Arabic room for its marks and
+   centre both names. Phones (420px and below) keep their existing look. */
+@media(min-width:421px){
+  .sn-brand{align-items:center;gap:6px}
+  .sn-brand-ar{font-size:1.32rem;line-height:1.3}
+  .sn-brand-en{font-size:.5rem;letter-spacing:.22em}
+}
 
 /* Language switcher */
 .lang-switcher{position:relative;flex-shrink:0;margin-left:4px}
